@@ -1,0 +1,99 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" );
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins",sans-serif;
+}
+
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(135deg, purple, blue);
+}
+
+h1 {
+    color: #fff;
+    font-size: 44px;
+    font-weight: 400;
+}
+
+span {
+    color: rgb(255, 0, 102);
+}
+
+.line {
+    position: relative;
+    width: 215px;
+    height: 4px;
+    background: #fff;
+    top: -5px;
+    left: 337px;
+}
+
+input {
+  width: 500px;   
+  height: 250px;
+  margin-top: 30px;
+  display: flex;
+  padding: 5px 10px;
+  margin-left: 30px;
+  outline: none;
+  border-radius: 12px;
+  border: none;
+  color: #fff;
+  font-size: 14px; 
+  padding-left: 2px 5px;
+  text-indent: 0;
+  vertical-align: top;
+  box-sizing: border-box;
+}
+
+textarea {
+    width: 500px;
+    height: 200px;          /* your desired height */
+    padding: 10px;           /* top-left padding */
+    box-sizing: border-box;   /* include padding in height */
+    font-family: 'Poppins', sans-serif;
+    background: rgb(63, 71, 181);
+  font-size: 16px;
+  line-height: 1.4;
+  vertical-align: top;      /* ensures text starts from top */
+  resize: none;             /* optional: prevent resizing */
+}
+
+
+select{
+ width: 370px;   
+ height: 45px;
+ margin: 10px 10px 0 30px;
+ border-radius: 50px;
+ background: rgb(63, 71, 181);
+ border: none;
+ color: #fff;
+ font-size: 16px;
+ outline: none;
+ padding: 0 12px;
+}
+
+
+button {
+    width: 120px;
+    height: 45px;
+    border-radius: 50px;
+    color: #fff;
+    background: rgb(255, 0, 102);
+    border: none;
+    cursor: pointer;
+}
+
+i {
+    padding: 5px;
+}
+
+input[:first-child] {
+    
+}

@@ -1,0 +1,22 @@
+{
+    "sourceFile": "index.html",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1760795615848,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1760795798572,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,9 +13,9 @@\n         <h1>Text To Speech <span> Convertor</span></h1>\r\n         <div class=\"line\"></div>\r\n         <!-- <input type=\"text\"> -->\r\n         <textarea placeholder=\"Write anything here....\"></textarea>\r\n-        <select id=\"\">\r\n+        <select>\r\n             <option value=\"apple\">Apple</option>\r\n             <option value=\"banana\">Banana</option>\r\n             <option value=\"orange\">Orange</option>\r\n             <option value=\"grapes\">Grapes</option>\r\n"
+                }
+            ],
+            "date": 1760795615848,
+            "name": "Commit-0",
+            "content": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n    <meta charset=\"UTF-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n    <title>Text to Speech Converter</title>\r\n    <link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css\">\r\n    <link rel=\"stylesheet\" href=\"./style.css\">\r\n</head>\r\n<body>\r\n    <div class=\"main\">\r\n        <div class=\"box\">\r\n        <h1>Text To Speech <span> Convertor</span></h1>\r\n        <div class=\"line\"></div>\r\n        <!-- <input type=\"text\"> -->\r\n        <textarea placeholder=\"Write anything here....\"></textarea>\r\n        <select id=\"\">\r\n            <option value=\"apple\">Apple</option>\r\n            <option value=\"banana\">Banana</option>\r\n            <option value=\"orange\">Orange</option>\r\n            <option value=\"grapes\">Grapes</option>\r\n            <option value=\"mango\">Mango</option>\r\n        </select>\r\n        <button onclick=\"\"><i class=\"fa-solid fa-play \" ></i>  Listen</button>\r\n        </div>\r\n    </div>\r\n    <script src=\"./main.js\"></script>\r\n</body>\r\n</html>"
+        }
+    ]
+}
